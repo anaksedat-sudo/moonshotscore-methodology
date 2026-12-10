@@ -15,13 +15,15 @@ The file holds derived metrics only. It contains no raw price or financial-state
 
 ## Where else it lives
 
-- Live, updating table: https://www.stockexpertai.com/valuation/implied-growth
+- Canonical source (live, updating table): https://www.stockexpertai.com/valuation/implied-growth
 - Q4 2026 report built on this data: https://www.stockexpertai.com/reports/implied-growth-q4-2026
 - Kaggle mirror: https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record
 - Charts: https://aiworker.works/q4-charts
 - Valuation method: https://www.stockexpertai.com/valuation-methodology
 
-This folder is the canonical, versioned copy. Each snapshot is a separate dated file and a matching GitHub release tag (`dataset-implied-growth-YYYY-MM-DD`).
+**Also available on:** [Kaggle](https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record) · [Hugging Face](https://huggingface.co/datasets/Stockexpertai/us-implied-growth-vs-record). All copies hold the same snapshot; the site table above is the canonical source.
+
+This folder is the versioned copy. Each snapshot is a separate dated file and a matching GitHub release tag (`dataset-implied-growth-YYYY-MM-DD`).
 
 ## Columns
 
