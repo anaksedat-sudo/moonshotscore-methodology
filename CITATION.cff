@@ -27,7 +27,7 @@ identifiers:
     value: "10.5281/zenodo.22728643"
     description: "Aggregate frequencies and coverage counts for a historical MoonshotScore snapshot (29 August 2026)"
 preferred-citation:
-  type: dataset
+  type: data
   title: "MoonshotScore snapshot of 3,638 US-listed stocks (26 Sep 2026) and a one-month score-band test"
   authors:
     - family-names: "Anak"
@@ -37,3 +37,14 @@ preferred-citation:
   version: "1.0"
   doi: "10.5281/zenodo.23274464"
   date-released: "2026-10-10"
+references:
+  - type: data
+    title: "What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)"
+    authors:
+      - name: "Stock Expert AI"
+    version: "2026-12-09"
+    date-released: "2026-12-10"
+    license: CC-BY-4.0
+    url: "https://www.stockexpertai.com/valuation/implied-growth"
+    repository: "https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth"
+    abstract: "Reverse-DCF implied ten-year free-cash-flow growth for 204 large US companies next to their five-year compound free-cash-flow growth record, with the gap in percentage points and MoonshotScore. Derived metrics only; data date 2026-12-09."

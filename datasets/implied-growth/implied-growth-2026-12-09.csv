@@ -1,0 +1,205 @@
+company,ticker,sector,price_asks_for_pct_a_year_10y,delivered_pct_a_year,delivered_years,gap_pts,moonshot_score,data_date,company_page
+"Amazon.com, Inc.",AMZN,Consumer Cyclical,48.3,-21.6,5,69.9,67,2026-12-09,https://www.stockexpertai.com/stock/amzn
+"Take-Two Interactive Software, Inc.",TTWO,Communication Services,54.1,-11.4,5,65.5,49,2026-12-09,https://www.stockexpertai.com/stock/ttwo
+Enel Chile S.A.,ENIC,Utilities,-3.6,-67.8,5,64.2,78,2026-12-09,https://www.stockexpertai.com/stock/enic
+Vistra Corp.,VST,Utilities,9.2,-42.6,5,51.8,66,2026-12-09,https://www.stockexpertai.com/stock/vst
+ArcelorMittal S.A.,MT,Basic Materials,29.2,-22.1,5,51.3,56,2026-12-09,https://www.stockexpertai.com/stock/mt
+Lumentum Holdings Inc.,LITE,Technology,34.5,-14.2,5,48.7,38,2026-12-09,https://www.stockexpertai.com/stock/lite
+"Fomento Económico Mexicano, S.A.B. de C.V.",FMX,Consumer Defensive,3.1,-45.3,5,48.4,80,2026-12-09,https://www.stockexpertai.com/stock/fmx
+Deere & Company,DE,Industrials,22.8,-16.0,5,38.8,63,2026-12-09,https://www.stockexpertai.com/stock/de
+"Western Midstream Partners, LP",WES,Energy,39.9,3.8,5,36.1,69,2026-12-09,https://www.stockexpertai.com/stock/wes
+Walmart Inc.,WMT,Consumer Defensive,25.4,-10.4,5,35.8,64,2026-12-09,https://www.stockexpertai.com/stock/wmt
+Genuine Parts Company,GPC,Consumer Cyclical,9.3,-25.8,5,35.1,60,2026-12-09,https://www.stockexpertai.com/stock/gpc
+Trimble Inc.,TRMB,Technology,8.6,-26.4,5,35.0,58,2026-12-09,https://www.stockexpertai.com/stock/trmb
+"Tesla, Inc.",TSLA,Consumer Cyclical,50.9,18.2,5,32.7,48,2026-12-09,https://www.stockexpertai.com/stock/tsla
+Tractor Supply Company,TSCO,Consumer Cyclical,22.7,-7.6,5,30.3,62,2026-12-09,https://www.stockexpertai.com/stock/tsco
+Texas Instruments Incorporated,TXN,Technology,14.8,-13.9,5,28.7,81,2026-12-09,https://www.stockexpertai.com/stock/txn
+"NIKE, Inc.",NKE,Consumer Cyclical,10.0,-18.2,5,28.2,59,2026-12-09,https://www.stockexpertai.com/stock/nke
+Alphabet Inc.,GOOGL,Communication Services,37.2,11.3,5,25.9,73,2026-12-09,https://www.stockexpertai.com/stock/googl
+"Matson, Inc.",MATX,Industrials,15.0,-8.3,5,23.3,77,2026-12-09,https://www.stockexpertai.com/stock/matx
+The Coca-Cola Company,KO,Consumer Defensive,12.2,-9.4,5,21.6,83,2026-12-09,https://www.stockexpertai.com/stock/ko
+Honeywell International Inc.,HON,Industrials,21.6,0.4,5,21.2,67,2026-12-09,https://www.stockexpertai.com/stock/hon
+Elevance Health Inc.,ELV,Healthcare,1.1,-20.0,5,21.1,80,2026-12-09,https://www.stockexpertai.com/stock/elv
+Biogen Inc.,BIIB,Healthcare,8.3,-11.6,5,19.9,71,2026-12-09,https://www.stockexpertai.com/stock/biib
+"BlackRock, Inc.",BLK,Financial Services,19.3,0.0,5,19.3,54,2026-12-09,https://www.stockexpertai.com/stock/blk
+"Avantor, Inc.",AVTR,Healthcare,8.1,-10.6,5,18.7,81,2026-12-09,https://www.stockexpertai.com/stock/avtr
+"Cisco Systems, Inc.",CSCO,Technology,15.2,-2.9,5,18.1,75,2026-12-09,https://www.stockexpertai.com/stock/csco
+Norfolk Southern Corporation,NSC,Industrials,18.1,0.1,5,18.0,67,2026-12-09,https://www.stockexpertai.com/stock/nsc
+Microsoft Corporation,MSFT,Technology,21.4,3.6,5,17.8,79,2026-12-09,https://www.stockexpertai.com/stock/msft
+Vertex Pharmaceuticals Incorporated,VRTX,Healthcare,17.4,1.3,5,16.1,87,2026-12-09,https://www.stockexpertai.com/stock/vrtx
+Thermo Fisher Scientific Inc.,TMO,Healthcare,14.4,-1.6,5,16.0,82,2026-12-09,https://www.stockexpertai.com/stock/tmo
+Amgen Inc.,AMGN,Healthcare,11.4,-3.9,5,15.3,85,2026-12-09,https://www.stockexpertai.com/stock/amgn
+Chemed Corporation,CHE,Healthcare,9.6,-5.4,5,15.0,86,2026-12-09,https://www.stockexpertai.com/stock/che
+Freeport-McMoRan Inc.,FCX,Basic Materials,16.1,1.1,5,15.0,61,2026-12-09,https://www.stockexpertai.com/stock/fcx
+Lattice Semiconductor Corporation,LSCC,Technology,25.5,10.8,5,14.7,67,2026-12-09,https://www.stockexpertai.com/stock/lscc
+Rio Tinto Group,RIO,Basic Materials,0.3,-14.2,5,14.5,72,2026-12-09,https://www.stockexpertai.com/stock/rio
+"The Home Depot, Inc.",HD,Consumer Cyclical,9.1,-5.0,5,14.1,70,2026-12-09,https://www.stockexpertai.com/stock/hd
+Bank of America Corporation,BAC,Financial Services,-5.8,-19.8,5,14.0,53,2026-12-09,https://www.stockexpertai.com/stock/bac
+"Huntington Ingalls Industries, Inc.",HII,Industrials,15.4,1.4,5,14.0,62,2026-12-09,https://www.stockexpertai.com/stock/hii
+Linde plc,LIN,Basic Materials,18.7,4.8,5,13.9,77,2026-12-09,https://www.stockexpertai.com/stock/lin
+Johnson & Johnson,JNJ,Healthcare,13.1,-0.5,5,13.6,82,2026-12-09,https://www.stockexpertai.com/stock/jnj
+AGNC Investment Corp.,AGNC,Real Estate,-4.4,-17.9,5,13.5,51,2026-12-09,https://www.stockexpertai.com/stock/agnc
+Danaher Corporation,DHR,Healthcare,12.1,-0.6,5,12.7,82,2026-12-09,https://www.stockexpertai.com/stock/dhr
+The Charles Schwab Corporation,SCHW,Financial Services,19.3,7.1,5,12.2,64,2026-12-09,https://www.stockexpertai.com/stock/schw
+Keurig Dr Pepper Inc.,KDP,Consumer Defensive,7.2,-4.9,5,12.1,65,2026-12-09,https://www.stockexpertai.com/stock/kdp
+"Schneider National, Inc.",SNDR,Industrials,10.1,-1.7,5,11.8,63,2026-12-09,https://www.stockexpertai.com/stock/sndr
+The Procter & Gamble Company,PG,Consumer Defensive,11.1,-0.6,5,11.7,80,2026-12-09,https://www.stockexpertai.com/stock/pg
+"Applied Materials, Inc.",AMAT,Technology,17.0,5.4,5,11.6,68,2026-12-09,https://www.stockexpertai.com/stock/amat
+International Business Machines Corporation,IBM,Technology,6.5,-4.2,5,10.7,70,2026-12-09,https://www.stockexpertai.com/stock/ibm
+"Entegris, Inc.",ENTG,Technology,15.3,4.7,5,10.6,67,2026-12-09,https://www.stockexpertai.com/stock/entg
+AbbVie Inc.,ABBV,Healthcare,11.3,1.2,5,10.1,83,2026-12-09,https://www.stockexpertai.com/stock/abbv
+Logitech International S.A.,LOGI,Technology,3.4,-6.7,5,10.1,72,2026-12-09,https://www.stockexpertai.com/stock/logi
+"Robinhood Markets, Inc.",HOOD,Financial Services,6.9,-3.0,5,9.9,41,2026-12-09,https://www.stockexpertai.com/stock/hood
+"SharkNinja, Inc.",SN,Consumer Cyclical,24.4,15.3,5,9.1,81,2026-12-09,https://www.stockexpertai.com/stock/sn
+Eli Lilly and Company,LLY,Healthcare,23.8,14.9,5,8.9,92,2026-12-09,https://www.stockexpertai.com/stock/lly
+Stifel Financial Corp.,SF,Financial Services,1.0,-7.9,5,8.9,50,2026-12-09,https://www.stockexpertai.com/stock/sf
+Hormel Foods Corporation,HRL,Consumer Defensive,2.0,-6.8,5,8.8,61,2026-12-09,https://www.stockexpertai.com/stock/hrl
+Fox Corporation,FOX,Communication Services,1.2,-7.4,5,8.6,79,2026-12-09,https://www.stockexpertai.com/stock/fox
+"Dollar Tree, Inc.",DLTR,Consumer Defensive,3.1,-5.1,5,8.2,83,2026-12-09,https://www.stockexpertai.com/stock/dltr
+Costco Wholesale Corporation,COST,Consumer Defensive,19.8,11.8,5,8.0,69,2026-12-09,https://www.stockexpertai.com/stock/cost
+Apple Inc.,AAPL,Technology,15.7,7.9,5,7.8,84,2026-12-09,https://www.stockexpertai.com/stock/aapl
+The Kroger Co.,KR,Consumer Defensive,5.0,-2.6,5,7.6,74,2026-12-09,https://www.stockexpertai.com/stock/kr
+"Meta Platforms, Inc.",META,Communication Services,21.8,14.3,5,7.5,74,2026-12-09,https://www.stockexpertai.com/stock/meta
+Owens Corning,OC,Basic Materials,10.2,3.0,5,7.2,61,2026-12-09,https://www.stockexpertai.com/stock/oc
+Pfizer Inc.,PFE,Healthcare,2.2,-4.8,5,7.0,80,2026-12-09,https://www.stockexpertai.com/stock/pfe
+QUALCOMM Incorporated,QCOM,Technology,7.0,0.0,5,7.0,72,2026-12-09,https://www.stockexpertai.com/stock/qcom
+UnitedHealth Group Incorporated,UNH,Healthcare,2.6,-4.4,5,7.0,77,2026-12-09,https://www.stockexpertai.com/stock/unh
+Visa Inc.,V,Financial Services,15.5,8.7,5,6.8,81,2026-12-09,https://www.stockexpertai.com/stock/v
+Lam Research Corporation,LRCX,Technology,15.2,8.6,5,6.6,70,2026-12-09,https://www.stockexpertai.com/stock/lrcx
+Semtech Corporation,SMTC,Technology,19.4,13.1,5,6.3,62,2026-12-09,https://www.stockexpertai.com/stock/smtc
+Abbott Laboratories,ABT,Healthcare,11.4,5.3,5,6.1,75,2026-12-09,https://www.stockexpertai.com/stock/abt
+"Ross Stores, Inc.",ROST,Consumer Cyclical,9.8,3.7,5,6.1,74,2026-12-09,https://www.stockexpertai.com/stock/rost
+"Church & Dwight Co., Inc.",CHD,Consumer Defensive,10.2,4.2,5,6.0,78,2026-12-09,https://www.stockexpertai.com/stock/chd
+"The TJX Companies, Inc.",TJX,Consumer Cyclical,10.1,4.2,5,5.9,72,2026-12-09,https://www.stockexpertai.com/stock/tjx
+Northrop Grumman Corporation,NOC,Industrials,8.0,2.8,5,5.2,72,2026-12-09,https://www.stockexpertai.com/stock/noc
+"PulteGroup, Inc.",PHM,Consumer Cyclical,5.5,0.3,5,5.2,72,2026-12-09,https://www.stockexpertai.com/stock/phm
+"Waste Connections, Inc.",WCN,Industrials,15.4,10.4,5,5.0,68,2026-12-09,https://www.stockexpertai.com/stock/wcn
+Philip Morris International Inc.,PM,Consumer Defensive,7.9,3.0,5,4.9,75,2026-12-09,https://www.stockexpertai.com/stock/pm
+SBA Communications Corporation,SBAC,Real Estate,5.9,1.3,5,4.6,61,2026-12-09,https://www.stockexpertai.com/stock/sbac
+Corning Incorporated,GLW,Technology,15.7,12.0,5,3.7,64,2026-12-09,https://www.stockexpertai.com/stock/glw
+Lockheed Martin Corporation,LMT,Industrials,5.1,1.5,5,3.6,77,2026-12-09,https://www.stockexpertai.com/stock/lmt
+"Palo Alto Networks, Inc.",PANW,Technology,27.5,24.3,5,3.2,69,2026-12-09,https://www.stockexpertai.com/stock/panw
+"United Parcel Service, Inc.",UPS,Industrials,1.8,-1.1,5,2.9,67,2026-12-09,https://www.stockexpertai.com/stock/ups
+Bristol-Myers Squibb Company,BMY,Healthcare,2.1,-0.7,5,2.8,85,2026-12-09,https://www.stockexpertai.com/stock/bmy
+Cognizant Technology Solutions Corporation,CTSH,Technology,0.5,-2.2,5,2.7,78,2026-12-09,https://www.stockexpertai.com/stock/ctsh
+"Valmont Industries, Inc.",VMI,Industrials,10.7,8.2,5,2.5,68,2026-12-09,https://www.stockexpertai.com/stock/vmi
+Medtronic plc,MDT,Healthcare,4.5,2.1,5,2.4,84,2026-12-09,https://www.stockexpertai.com/stock/mdt
+"Motorola Solutions, Inc.",MSI,Technology,15.2,13.0,5,2.2,78,2026-12-09,https://www.stockexpertai.com/stock/msi
+AT&T Inc.,T,Communication Services,-4.7,-6.7,5,2.0,68,2026-12-09,https://www.stockexpertai.com/stock/t
+"Rollins, Inc.",ROL,Consumer Cyclical,11.4,9.5,5,1.9,63,2026-12-09,https://www.stockexpertai.com/stock/rol
+Flutter Entertainment plc,FLUT,Consumer Cyclical,1.9,0.1,5,1.8,39,2026-12-09,https://www.stockexpertai.com/stock/flut
+McDonald's Corporation,MCD,Consumer Cyclical,11.0,9.2,5,1.8,72,2026-12-09,https://www.stockexpertai.com/stock/mcd
+"PepsiCo, Inc.",PEP,Consumer Defensive,5.6,3.8,5,1.8,73,2026-12-09,https://www.stockexpertai.com/stock/pep
+Stryker Corporation,SYK,Healthcare,10.5,9.0,5,1.5,77,2026-12-09,https://www.stockexpertai.com/stock/syk
+"Waste Management, Inc.",WM,Industrials,10.7,9.7,5,1.0,72,2026-12-09,https://www.stockexpertai.com/stock/wm
+Hubbell Incorporated,HUBB,Industrials,10.0,9.3,5,0.7,65,2026-12-09,https://www.stockexpertai.com/stock/hubb
+S&P Global Inc.,SPGI,Financial Services,10.0,9.3,5,0.7,64,2026-12-09,https://www.stockexpertai.com/stock/spgi
+CME Group Inc.,CME,Financial Services,11.1,10.7,5,0.4,73,2026-12-09,https://www.stockexpertai.com/stock/cme
+"Altria Group, Inc.",MO,Consumer Defensive,2.6,2.2,5,0.4,85,2026-12-09,https://www.stockexpertai.com/stock/mo
+"Intuitive Surgical, Inc.",ISRG,Healthcare,16.7,16.9,5,-0.2,76,2026-12-09,https://www.stockexpertai.com/stock/isrg
+"L3Harris Technologies, Inc.",LHX,Industrials,1.9,2.1,5,-0.2,65,2026-12-09,https://www.stockexpertai.com/stock/lhx
+Public Storage,PSA,Real Estate,8.9,9.1,5,-0.2,71,2026-12-09,https://www.stockexpertai.com/stock/psa
+"CrowdStrike Holdings, Inc.",CRWD,Technology,34.6,35.0,5,-0.4,65,2026-12-09,https://www.stockexpertai.com/stock/crwd
+Caterpillar Inc.,CAT,Industrials,11.3,12.1,5,-0.8,62,2026-12-09,https://www.stockexpertai.com/stock/cat
+"Quanta Services, Inc.",PWR,Industrials,12.8,13.6,5,-0.8,63,2026-12-09,https://www.stockexpertai.com/stock/pwr
+"Gilead Sciences, Inc.",GILD,Healthcare,3.8,4.7,5,-0.9,75,2026-12-09,https://www.stockexpertai.com/stock/gild
+Kirby Corporation,KEX,Industrials,5.6,6.5,5,-0.9,71,2026-12-09,https://www.stockexpertai.com/stock/kex
+Allegion plc,ALLE,Industrials,8.1,9.1,5,-1.0,76,2026-12-09,https://www.stockexpertai.com/stock/alle
+"Nasdaq, Inc.",NDAQ,Financial Services,12.1,13.3,5,-1.2,68,2026-12-09,https://www.stockexpertai.com/stock/ndaq
+The Kraft Heinz Company,KHC,Consumer Defensive,-4.6,-3.3,5,-1.3,50,2026-12-09,https://www.stockexpertai.com/stock/khc
+Verizon Communications Inc.,VZ,Communication Services,-3.1,-1.7,5,-1.4,76,2026-12-09,https://www.stockexpertai.com/stock/vz
+"Charter Communications, Inc.",CHTR,Communication Services,-9.2,-7.7,5,-1.5,61,2026-12-09,https://www.stockexpertai.com/stock/chtr
+"Ulta Beauty, Inc.",ULTA,Consumer Cyclical,8.5,10.2,5,-1.7,77,2026-12-09,https://www.stockexpertai.com/stock/ulta
+"Coinbase Global, Inc.",COIN,Financial Services,-6.2,-4.1,5,-2.1,24,2026-12-09,https://www.stockexpertai.com/stock/coin
+MSCI Inc.,MSCI,Financial Services,13.1,15.3,5,-2.2,66,2026-12-09,https://www.stockexpertai.com/stock/msci
+"Fortinet, Inc.",FTNT,Technology,16.1,18.4,5,-2.3,82,2026-12-09,https://www.stockexpertai.com/stock/ftnt
+Broadcom Inc.,AVGO,Technology,15.9,18.3,5,-2.4,77,2026-12-09,https://www.stockexpertai.com/stock/avgo
+FedEx Corporation,FDX,Industrials,1.4,3.8,5,-2.4,68,2026-12-09,https://www.stockexpertai.com/stock/fdx
+FactSet Research Systems Inc.,FDS,Financial Services,4.8,7.5,5,-2.7,66,2026-12-09,https://www.stockexpertai.com/stock/fds
+Aramark,ARMK,Industrials,14.4,18.1,5,-3.7,64,2026-12-09,https://www.stockexpertai.com/stock/armk
+Atlassian Corporation,TEAM,Technology,7.7,11.8,5,-4.1,67,2026-12-09,https://www.stockexpertai.com/stock/team
+Mastercard Incorporated,MA,Financial Services,15.9,20.3,5,-4.4,81,2026-12-09,https://www.stockexpertai.com/stock/ma
+"Automatic Data Processing, Inc.",ADP,Technology,10.5,15.2,5,-4.7,82,2026-12-09,https://www.stockexpertai.com/stock/adp
+Rambus Inc.,RMBS,Technology,11.5,16.4,5,-4.9,64,2026-12-09,https://www.stockexpertai.com/stock/rmbs
+"EastGroup Properties, Inc.",EGP,Real Estate,14.9,19.9,5,-5.0,67,2026-12-09,https://www.stockexpertai.com/stock/egp
+"Analog Devices, Inc.",ADI,Technology,12.8,17.9,5,-5.1,79,2026-12-09,https://www.stockexpertai.com/stock/adi
+Barrick Mining Corporation,B,Basic Materials,-0.8,4.5,5,-5.3,76,2026-12-09,https://www.stockexpertai.com/stock/b
+Petróleo Brasileiro S.A. - Petrobras,PBR,Energy,-11.5,-6.2,5,-5.3,70,2026-12-09,https://www.stockexpertai.com/stock/pbr
+Accenture plc,ACN,Technology,1.2,6.7,5,-5.5,78,2026-12-09,https://www.stockexpertai.com/stock/acn
+"Manhattan Associates, Inc.",MANH,Technology,16.5,22.0,5,-5.5,81,2026-12-09,https://www.stockexpertai.com/stock/manh
+Gentex Corporation,GNTX,Consumer Cyclical,-3.7,2.1,5,-5.8,72,2026-12-09,https://www.stockexpertai.com/stock/gntx
+"Cencora, Inc.",COR,Healthcare,5.6,11.7,5,-6.1,84,2026-12-09,https://www.stockexpertai.com/stock/cor
+"Merck & Co., Inc.",MRK,Healthcare,9.6,16.2,5,-6.6,77,2026-12-09,https://www.stockexpertai.com/stock/mrk
+"Autodesk, Inc.",ADSK,Technology,5.2,12.4,5,-7.2,74,2026-12-09,https://www.stockexpertai.com/stock/adsk
+Trane Technologies plc,TT,Industrials,9.4,16.9,5,-7.5,69,2026-12-09,https://www.stockexpertai.com/stock/tt
+Alamos Gold Inc.,AGI,Basic Materials,24.2,32.1,5,-7.9,68,2026-12-09,https://www.stockexpertai.com/stock/agi
+Crown Castle Inc.,CCI,Real Estate,6.8,15.0,5,-8.2,57,2026-12-09,https://www.stockexpertai.com/stock/cci
+"PayPal Holdings, Inc.",PYPL,Financial Services,-6.1,2.2,5,-8.3,63,2026-12-09,https://www.stockexpertai.com/stock/pypl
+"Assurant, Inc.",AIZ,Financial Services,-4.7,5.5,5,-10.2,73,2026-12-09,https://www.stockexpertai.com/stock/aiz
+Aptiv PLC,APTV,Consumer Cyclical,2.7,13.0,5,-10.3,59,2026-12-09,https://www.stockexpertai.com/stock/aptv
+Blackstone Inc.,BX,Financial Services,9.7,20.0,5,-10.3,55,2026-12-09,https://www.stockexpertai.com/stock/bx
+Seagate Technology Holdings plc,STX,Technology,12.1,22.4,5,-10.3,79,2026-12-09,https://www.stockexpertai.com/stock/stx
+PTC Inc.,PTC,Technology,10.0,20.5,5,-10.5,83,2026-12-09,https://www.stockexpertai.com/stock/ptc
+"SS&C Technologies Holdings, Inc.",SSNC,Technology,-1.6,9.1,5,-10.7,74,2026-12-09,https://www.stockexpertai.com/stock/ssnc
+Chubb Limited,CB,Financial Services,-5.3,5.5,5,-10.8,76,2026-12-09,https://www.stockexpertai.com/stock/cb
+"Copart, Inc.",CPRT,Industrials,8.3,19.1,5,-10.8,63,2026-12-09,https://www.stockexpertai.com/stock/cprt
+"Leidos Holdings, Inc.",LDOS,Technology,-3.8,7.1,5,-10.9,73,2026-12-09,https://www.stockexpertai.com/stock/ldos
+"Brown & Brown, Inc.",BRO,Financial Services,5.0,16.6,5,-11.6,60,2026-12-09,https://www.stockexpertai.com/stock/bro
+Amphenol Corporation,APH,Technology,15.5,27.2,5,-11.7,72,2026-12-09,https://www.stockexpertai.com/stock/aph
+Shell plc,SHEL,Energy,-6.1,6.4,5,-12.5,76,2026-12-09,https://www.stockexpertai.com/stock/shel
+"J.B. Hunt Transport Services, Inc.",JBHT,Industrials,7.2,19.8,5,-12.6,66,2026-12-09,https://www.stockexpertai.com/stock/jbht
+"Prologis, Inc.",PLD,Real Estate,11.4,24.3,5,-12.9,65,2026-12-09,https://www.stockexpertai.com/stock/pld
+"Pinnacle Financial Partners, Inc.",PNFP,Financial Services,-2.8,11.4,5,-14.2,55,2026-12-09,https://www.stockexpertai.com/stock/pnfp
+Shopify Inc.,SHOP,Technology,25.1,39.3,5,-14.2,63,2026-12-09,https://www.stockexpertai.com/stock/shop
+"Broadridge Financial Solutions, Inc.",BR,Technology,4.4,18.8,5,-14.4,75,2026-12-09,https://www.stockexpertai.com/stock/br
+"Interactive Brokers Group, Inc.",IBKR,Financial Services,-0.3,14.4,5,-14.7,55,2026-12-09,https://www.stockexpertai.com/stock/ibkr
+"CareTrust REIT, Inc.",CTRE,Real Estate,7.5,22.5,5,-15.0,76,2026-12-09,https://www.stockexpertai.com/stock/ctre
+Lululemon Athletica Inc.,LULU,Consumer Cyclical,-5.4,9.9,5,-15.3,66,2026-12-09,https://www.stockexpertai.com/stock/lulu
+Antero Resources Corporation,AR,Energy,-3.9,12.6,5,-16.5,62,2026-12-09,https://www.stockexpertai.com/stock/ar
+SLB N.V.,SLB,Energy,4.3,21.3,5,-17.0,66,2026-12-09,https://www.stockexpertai.com/stock/slb
+Realty Income Corporation,O,Real Estate,11.0,29.3,5,-18.3,67,2026-12-09,https://www.stockexpertai.com/stock/o
+Comcast Corporation,CMCSA,Communication Services,-10.5,8.0,5,-18.5,74,2026-12-09,https://www.stockexpertai.com/stock/cmcsa
+Adobe Inc.,ADBE,Technology,-5.8,13.2,5,-19.0,81,2026-12-09,https://www.stockexpertai.com/stock/adbe
+"CF Industries Holdings, Inc.",CF,Basic Materials,-4.8,14.3,5,-19.1,83,2026-12-09,https://www.stockexpertai.com/stock/cf
+Rentokil Initial plc,RTO,Industrials,-5.3,14.2,5,-19.5,65,2026-12-09,https://www.stockexpertai.com/stock/rto
+Boston Scientific Corporation,BSX,Healthcare,6.5,26.4,5,-19.9,74,2026-12-09,https://www.stockexpertai.com/stock/bsx
+W. R. Berkley Corporation,WRB,Financial Services,-3.5,17.1,5,-20.6,69,2026-12-09,https://www.stockexpertai.com/stock/wrb
+"ServiceNow, Inc.",NOW,Technology,6.2,27.6,5,-21.4,60,2026-12-09,https://www.stockexpertai.com/stock/now
+RTX Corporation,RTX,Industrials,12.8,35.4,5,-22.6,70,2026-12-09,https://www.stockexpertai.com/stock/rtx
+"Arista Networks, Inc.",ANET,Technology,19.3,42.7,5,-23.4,76,2026-12-09,https://www.stockexpertai.com/stock/anet
+"The Trade Desk, Inc.",TTD,Communication Services,-4.2,19.6,5,-23.8,64,2026-12-09,https://www.stockexpertai.com/stock/ttd
+"Advanced Micro Devices, Inc.",AMD,Technology,29.2,54.0,5,-24.8,68,2026-12-09,https://www.stockexpertai.com/stock/amd
+"MetLife, Inc.",MET,Financial Services,-15.3,9.5,5,-24.8,67,2026-12-09,https://www.stockexpertai.com/stock/met
+The Progressive Corporation,PGR,Financial Services,-4.1,20.8,5,-24.9,70,2026-12-09,https://www.stockexpertai.com/stock/pgr
+"Comfort Systems USA, Inc.",FIX,Industrials,4.7,31.5,5,-26.8,70,2026-12-09,https://www.stockexpertai.com/stock/fix
+Intuit Inc.,INTU,Technology,-5.0,22.6,5,-27.6,74,2026-12-09,https://www.stockexpertai.com/stock/intu
+American Express Company,AXP,Financial Services,3.4,31.2,5,-27.8,57,2026-12-09,https://www.stockexpertai.com/stock/axp
+"Netflix, Inc.",NFLX,Communication Services,8.3,37.4,5,-29.1,74,2026-12-09,https://www.stockexpertai.com/stock/nflx
+"Salesforce, Inc.",CRM,Technology,-2.4,28.6,5,-31.0,74,2026-12-09,https://www.stockexpertai.com/stock/crm
+"American International Group, Inc.",AIG,Financial Services,-5.3,26.1,5,-31.4,69,2026-12-09,https://www.stockexpertai.com/stock/aig
+The Walt Disney Company,DIS,Communication Services,8.2,39.7,5,-31.5,75,2026-12-09,https://www.stockexpertai.com/stock/dis
+"TKO Group Holdings, Inc.",TKO,Communication Services,-3.8,28.6,5,-32.4,76,2026-12-09,https://www.stockexpertai.com/stock/tko
+Synchrony Financial,SYF,Financial Services,-27.1,5.6,5,-32.7,63,2026-12-09,https://www.stockexpertai.com/stock/syf
+"Okta, Inc.",OKTA,Technology,15.4,51.1,5,-35.7,77,2026-12-09,https://www.stockexpertai.com/stock/okta
+"OneMain Holdings, Inc.",OMF,Financial Services,-29.1,7.2,5,-36.3,64,2026-12-09,https://www.stockexpertai.com/stock/omf
+"Datadog, Inc.",DDOG,Technology,21.5,64.4,5,-42.9,60,2026-12-09,https://www.stockexpertai.com/stock/ddog
+State Street Corporation,STT,Financial Services,-15.6,29.5,5,-45.1,55,2026-12-09,https://www.stockexpertai.com/stock/stt
+Vicor Corporation,VICR,Technology,32.2,81.3,5,-49.1,55,2026-12-09,https://www.stockexpertai.com/stock/vicr
+Agnico Eagle Mines Limited,AEM,Basic Materials,8.7,58.0,5,-49.3,79,2026-12-09,https://www.stockexpertai.com/stock/aem
+"NextEra Energy, Inc.",NEE,Utilities,21.0,70.3,5,-49.3,64,2026-12-09,https://www.stockexpertai.com/stock/nee
+Vertiv Holdings Co,VRT,Industrials,8.8,64.6,5,-55.8,64,2026-12-09,https://www.stockexpertai.com/stock/vrt
+Chevron Corporation,CVX,Energy,0.5,58.2,5,-57.7,71,2026-12-09,https://www.stockexpertai.com/stock/cvx
+"Fidelity National Financial, Inc.",FNF,Financial Services,-28.1,31.1,5,-59.2,56,2026-12-09,https://www.stockexpertai.com/stock/fnf
+Devon Energy Corporation,DVN,Energy,10.9,70.7,5,-59.8,69,2026-12-09,https://www.stockexpertai.com/stock/dvn
+Zeta Global Holdings Corp.,ZETA,Technology,14.6,78.1,5,-63.5,75,2026-12-09,https://www.stockexpertai.com/stock/zeta
+UiPath Inc.,PATH,Technology,2.3,68.4,5,-66.1,64,2026-12-09,https://www.stockexpertai.com/stock/path
+MercadoLibre,MELI,Consumer Cyclical,-9.2,63.0,5,-72.2,65,2026-12-09,https://www.stockexpertai.com/stock/meli
+NVIDIA Corporation,NVDA,Technology,8.1,83.1,5,-75.0,86,2026-12-09,https://www.stockexpertai.com/stock/nvda
+Sea Limited,SE,Consumer Cyclical,2.2,83.1,5,-80.9,59,2026-12-09,https://www.stockexpertai.com/stock/se
+"Micron Technology, Inc.",MU,Technology,2.3,89.1,5,-86.8,90,2026-12-09,https://www.stockexpertai.com/stock/mu
+GE Aerospace,GE,Industrials,17.9,106.4,5,-88.5,68,2026-12-09,https://www.stockexpertai.com/stock/ge
+SanDisk Corp.,SNDK,Technology,-9.7,79.1,5,-88.8,83,2026-12-09,https://www.stockexpertai.com/stock/sndk
+"Globalstar, Inc.",GSAT,Communication Services,8.3,102.7,5,-94.4,47,2026-12-09,https://www.stockexpertai.com/stock/gsat
+"QXO, Inc.",QXO,Industrials,27.6,157.9,5,-130.3,20,2026-12-09,https://www.stockexpertai.com/stock/qxo
+ConocoPhillips,COP,Energy,2.9,142.1,5,-139.2,73,2026-12-09,https://www.stockexpertai.com/stock/cop
+Expand Energy Corporation,EXE,Energy,-5.4,142.3,5,-147.7,63,2026-12-09,https://www.stockexpertai.com/stock/exe

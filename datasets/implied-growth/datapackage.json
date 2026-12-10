@@ -1,0 +1,64 @@
+{
+  "profile": "tabular-data-package",
+  "name": "stockexpertai-implied-growth",
+  "id": "https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth",
+  "title": "What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)",
+  "description": "Reverse-DCF implied ten-year free-cash-flow growth for 204 large US-listed companies next to their five-year compound free-cash-flow growth record, the gap in percentage points, and MoonshotScore. Derived metrics only; no raw vendor price or financial series. Educational data, not investment advice.",
+  "version": "2026-12-09",
+  "created": "2026-12-10T00:00:00Z",
+  "homepage": "https://www.stockexpertai.com/valuation/implied-growth",
+  "keywords": ["finance", "stocks", "valuation", "reverse dcf", "implied growth", "free cash flow", "us equities"],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Stock Expert AI",
+      "path": "https://www.stockexpertai.com",
+      "email": "sedat@stockexpertai.com",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stock Expert AI implied growth table",
+      "path": "https://www.stockexpertai.com/valuation/implied-growth"
+    },
+    {
+      "title": "Valuation methodology",
+      "path": "https://www.stockexpertai.com/valuation-methodology"
+    }
+  ],
+  "resources": [
+    {
+      "name": "implied-growth-2026-12-09",
+      "path": "implied-growth-2026-12-09.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 22882,
+      "hash": "sha256:9ca0e94aad2096d2091925484eebb4a7f8cb9e242f67650d9d358bca0a78a598",
+      "dialect": { "delimiter": ",", "quoteChar": "\"", "header": true },
+      "schema": {
+        "fields": [
+          { "name": "company", "type": "string", "description": "Company name", "constraints": { "required": true } },
+          { "name": "ticker", "type": "string", "description": "US ticker symbol", "constraints": { "required": true, "unique": true } },
+          { "name": "sector", "type": "string", "description": "Sector" },
+          { "name": "price_asks_for_pct_a_year_10y", "type": "number", "description": "Implied yearly free-cash-flow growth over the next ten years (reverse DCF), percent a year" },
+          { "name": "delivered_pct_a_year", "type": "number", "description": "Compound yearly growth of annual free cash flow over the delivered record, percent a year" },
+          { "name": "delivered_years", "type": "integer", "description": "Fiscal years in the delivered record", "constraints": { "minimum": 1 } },
+          { "name": "gap_pts", "type": "number", "description": "price_asks_for_pct_a_year_10y minus delivered_pct_a_year, percentage points; positive means the price asks for more than the record" },
+          { "name": "moonshot_score", "type": "integer", "description": "Stock Expert AI MoonshotScore, 0-100 educational research rating (not a buy or sell recommendation)", "constraints": { "minimum": 0, "maximum": 100 } },
+          { "name": "data_date", "type": "date", "format": "default", "description": "Date the row's figures were calculated" },
+          { "name": "company_page", "type": "string", "format": "uri", "description": "The company's page on stockexpertai.com" }
+        ],
+        "primaryKey": ["ticker"]
+      }
+    }
+  ]
+}

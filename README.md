@@ -83,6 +83,12 @@ Scores are recalculated from the most recent completed US trading session, so th
 
 Both releases publish derived scores and aggregates only, not raw vendor data.
 
+## Datasets
+
+Versioned open datasets kept in this repository (CC BY 4.0, derived metrics only):
+
+- [`datasets/implied-growth/`](datasets/implied-growth/) — *What US share prices assume: implied free-cash-flow growth vs five-year record* for 204 large US companies (reverse DCF, data date 2026-12-09). CSV + [Frictionless `datapackage.json`](datasets/implied-growth/datapackage.json). Live table: https://www.stockexpertai.com/valuation/implied-growth · Q4 2026 report: https://www.stockexpertai.com/reports/implied-growth-q4-2026
+
 ## Citing
 
 See [CITATION.cff](CITATION.cff). Suggested form: *Stock Expert AI (2026). MoonshotScore Methodology. https://www.stockexpertai.com/methodology*
