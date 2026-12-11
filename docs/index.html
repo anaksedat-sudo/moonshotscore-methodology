@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock Expert AI open datasets: MoonshotScore V2 and implied growth</title>
+<meta name="description" content="Two open CC BY 4.0 datasets from Stock Expert AI: MoonshotScore V2 ratings for 4,954 US-listed stocks and implied free-cash-flow growth vs five-year record for 204 large US companies.">
+<link rel="canonical" href="https://anaksedat-sudo.github.io/moonshotscore-methodology/">
+<style>
+body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1d2327;background:#fff}
+h1{font-size:1.6rem;line-height:1.3}h2{font-size:1.2rem;margin-top:2rem;border-top:3px solid #16a085;padding-top:1rem}
+a{color:#0e6655}dt{font-weight:600}dd{margin:0 0 .5rem 0}.note{background:#f4f8f7;border-left:4px solid #f5c518;padding:.6rem 1rem}
+small,footer{color:#555}
+</style>
+<script type="application/ld+json">
+[
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#moonshotscore-v2",
+ "name": "MoonshotScore V2 snapshot of US-listed stocks (2026-12-11)",
+ "description": "MoonshotScore V2 (engine v4.2) 0-100 educational research rating and five sector-relative pillar scores (Business Quality, Financial Safety, Valuation, Growth Durability, Momentum) for 4,954 US-listed common stocks and ADRs, captured on 11 December 2026. Derived ratings only; no prices or financial statement figures. Educational rating, not a buy or sell recommendation.",
+ "url": "https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/moonshotscore-v2",
+ "sameAs": [
+  "https://huggingface.co/datasets/Stockexpertai/moonshotscore-us-stocks",
+  "https://www.kaggle.com/datasets/stockexpertai/moonshotscore-v2-ratings-4954-us-stocks"
+ ],
+ "isBasedOn": "https://www.stockexpertai.com/methodology",
+ "version": "1.0.0",
+ "dateModified": "2026-12-11",
+ "temporalCoverage": "2026-12-10/2026-12-11",
+ "spatialCoverage": "United States",
+ "keywords": ["stocks", "equity research", "factor scoring", "MoonshotScore", "US equities"],
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isAccessibleForFree": true,
+ "creator": [
+  {"@type": "Organization", "name": "Stock Expert AI", "url": "https://www.stockexpertai.com"},
+  {"@type": "Person", "name": "Sedat Anak", "affiliation": {"@type": "Organization", "name": "Stock Expert AI"}}
+ ],
+ "publisher": {"@type": "Organization", "name": "Stock Expert AI", "url": "https://www.stockexpertai.com"},
+ "distribution": [{
+  "@type": "DataDownload",
+  "encodingFormat": "text/csv",
+  "contentUrl": "https://raw.githubusercontent.com/anaksedat-sudo/moonshotscore-methodology/main/datasets/moonshotscore-v2/moonshotscore-v2-us-stocks-2026-12-11.csv"
+ }]
+},
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#implied-growth",
+ "name": "What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)",
+ "description": "Reverse-DCF implied ten-year free-cash-flow growth for 204 large US-listed companies next to their five-year compound free-cash-flow growth record, the gap in percentage points, and MoonshotScore. Derived metrics only; no raw vendor price or financial series. Data date 2026-12-09. Educational data, not investment advice.",
+ "url": "https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth",
+ "sameAs": [
+  "https://www.stockexpertai.com/valuation/implied-growth",
+  "https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record",
+  "https://huggingface.co/datasets/Stockexpertai/us-implied-growth-vs-record"
+ ],
+ "isBasedOn": "https://www.stockexpertai.com/valuation-methodology",
+ "version": "2026-12-09",
+ "dateModified": "2026-12-10",
+ "temporalCoverage": "2026-12-09",
+ "spatialCoverage": "United States",
+ "keywords": ["valuation", "reverse DCF", "implied growth", "free cash flow", "US equities"],
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isAccessibleForFree": true,
+ "creator": [
+  {"@type": "Organization", "name": "Stock Expert AI", "url": "https://www.stockexpertai.com"},
+  {"@type": "Person", "name": "Sedat Anak", "affiliation": {"@type": "Organization", "name": "Stock Expert AI"}}
+ ],
+ "publisher": {"@type": "Organization", "name": "Stock Expert AI", "url": "https://www.stockexpertai.com"},
+ "distribution": [{
+  "@type": "DataDownload",
+  "encodingFormat": "text/csv",
+  "contentUrl": "https://raw.githubusercontent.com/anaksedat-sudo/moonshotscore-methodology/main/datasets/implied-growth/implied-growth-2026-12-09.csv"
+ }]
+},
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#v1-archive",
+ "name": "MoonshotScore snapshot of 3,638 US-listed stocks (26 Sep 2026) and a one-month score-band test",
+ "description": "Archived snapshot from the retired V1 MoonshotScore model (9-signal composite) for 3,638 US-listed stocks on 26 September 2026, with a one-month score-band check. Not comparable with V2 scores.",
+ "identifier": "https://doi.org/10.5281/zenodo.23274464",
+ "url": "https://doi.org/10.5281/zenodo.23274464",
+ "sameAs": [
+  "https://zenodo.org/records/23274464",
+  "https://huggingface.co/datasets/Stockexpertai/moonshotscore-us-stocks-2026-09"
+ ],
+ "version": "1.0",
+ "datePublished": "2026-10-10",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isAccessibleForFree": true,
+ "creator": [
+  {"@type": "Organization", "name": "Stock Expert AI", "url": "https://www.stockexpertai.com"},
+  {"@type": "Person", "name": "Sedat Anak", "affiliation": {"@type": "Organization", "name": "Stock Expert AI"}}
+ ],
+ "publisher": {"@type": "Organization", "name": "Zenodo"}
+}
+]
+</script>
+</head>
+<body>
+<h1>Stock Expert AI open datasets</h1>
+<p>Two small, open tables about US-listed stocks, published by <a href="https://www.stockexpertai.com">Stock Expert AI</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Both hold derived figures only: ratings and growth rates we calculate, no raw prices or financial statements.</p>
+<p class="note">These files are snapshots. The live, updating versions are on <a href="https://www.stockexpertai.com">www.stockexpertai.com</a>, which is the primary source. Educational content, not investment advice. Past performance does not guarantee future results.</p>
+
+<h2 id="moonshotscore-v2">MoonshotScore V2 ratings, 4,954 US stocks</h2>
+<p>One row per company: the 0–100 MoonshotScore, its band (Exceptional, Strong, Fair, Weak) and five pillar scores for business quality, financial safety, valuation, growth durability and momentum. Each pillar is measured against frozen sector norms, so 50 means the sector's typical company. Captured 11 December 2026.</p>
+<dl>
+<dt>Download</dt><dd><a href="https://raw.githubusercontent.com/anaksedat-sudo/moonshotscore-methodology/main/datasets/moonshotscore-v2/moonshotscore-v2-us-stocks-2026-12-11.csv">moonshotscore-v2-us-stocks-2026-12-11.csv</a> (CSV, about 700 KB) · <a href="https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/moonshotscore-v2">README and schema</a></dd>
+<dt>Same data elsewhere</dt><dd><a href="https://huggingface.co/datasets/Stockexpertai/moonshotscore-us-stocks">Hugging Face</a> · <a href="https://www.kaggle.com/datasets/stockexpertai/moonshotscore-v2-ratings-4954-us-stocks">Kaggle</a></dd>
+<dt>How the score works</dt><dd><a href="https://www.stockexpertai.com/methodology">www.stockexpertai.com/methodology</a></dd>
+</dl>
+
+<h2 id="implied-growth">Implied growth vs record, 204 large US companies</h2>
+<p>For each company: the yearly free-cash-flow growth over the next ten years that today's share price implies (a reverse discounted cash flow), the growth the company actually delivered over its last five fiscal years, and the gap between the two. Data date 9 December 2026.</p>
+<dl>
+<dt>Download</dt><dd><a href="https://raw.githubusercontent.com/anaksedat-sudo/moonshotscore-methodology/main/datasets/implied-growth/implied-growth-2026-12-09.csv">implied-growth-2026-12-09.csv</a> (CSV, about 23 KB) · <a href="https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth">README and schema</a></dd>
+<dt>Live table</dt><dd><a href="https://www.stockexpertai.com/valuation/implied-growth">www.stockexpertai.com/valuation/implied-growth</a></dd>
+<dt>Same data elsewhere</dt><dd><a href="https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record">Kaggle</a> · <a href="https://huggingface.co/datasets/Stockexpertai/us-implied-growth-vs-record">Hugging Face</a></dd>
+</dl>
+
+<h2 id="v1-archive">Archive: V1 snapshot (September 2026)</h2>
+<p>An earlier snapshot from the retired V1 model, kept for reference with a DOI: <a href="https://doi.org/10.5281/zenodo.23274464">10.5281/zenodo.23274464</a>. V1 and V2 scores measure different things, so don't join the two to study changes over time. Aggregate counts from an August 2026 snapshot: <a href="https://doi.org/10.5281/zenodo.22728643">10.5281/zenodo.22728643</a>.</p>
+
+<h2>Citing</h2>
+<p>Stock Expert AI (2026). Credit "Stock Expert AI, www.stockexpertai.com" and link the dataset. Machine-readable citation: <a href="https://github.com/anaksedat-sudo/moonshotscore-methodology/blob/main/CITATION.cff">CITATION.cff</a>.</p>
+
+<footer><p>Last updated 11 December 2026 · Maintained by Sedat Anak, Stock Expert AI · <a href="https://github.com/anaksedat-sudo/moonshotscore-methodology">Source repository</a></p></footer>
+</body>
+</html>
