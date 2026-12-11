@@ -18,7 +18,6 @@ The file holds derived metrics only. It contains no raw price or financial-state
 - Canonical source (live, updating table): https://www.stockexpertai.com/valuation/implied-growth
 - Q4 2026 report built on this data: https://www.stockexpertai.com/reports/implied-growth-q4-2026
 - Kaggle mirror: https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record
-- Charts: https://aiworker.works/q4-charts
 - Valuation method: https://www.stockexpertai.com/valuation-methodology
 
 **Also available on:** [Kaggle](https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record) · [Hugging Face](https://huggingface.co/datasets/Stockexpertai/us-implied-growth-vs-record). All copies hold the same snapshot; the site table above is the canonical source.
