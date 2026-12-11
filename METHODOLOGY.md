@@ -10,7 +10,7 @@
 
 Source of truth: the live pages https://www.stockexpertai.com/methodology (markdown feed https://www.stockexpertai.com/methodology.md, last updated 2026-11-27) and the technical appendix https://www.stockexpertai.com/moonshot-methodology#technical-appendix ("Technical appendix — MoonshotScore v4.2", which the site says is generated from the scoring engine's constants). This file restates those pages as of 11 Dec 2026. If it and the live pages ever differ, the live pages win; please open an issue.
 
-The site calls v4.2 "the only current scoring model" and says "earlier versions 1 and 2 are retired and do not describe the current score".
+The current model is MoonshotScore V2, computed by engine v4.2. Only the V1 model is retired; earlier V2 engine revisions are not recalculated.
 
 > This is educational content, not investment advice. Past performance does not guarantee future results.
 
