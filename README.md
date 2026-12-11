@@ -89,6 +89,8 @@ Versioned open datasets kept in this repository (CC BY 4.0, derived metrics only
 
 - [`datasets/implied-growth/`](datasets/implied-growth/) — *What US share prices assume: implied free-cash-flow growth vs five-year record* for 204 large US companies (reverse DCF, data date 2026-12-09). CSV + [Frictionless `datapackage.json`](datasets/implied-growth/datapackage.json). Live table: https://www.stockexpertai.com/valuation/implied-growth · Q4 2026 report: https://www.stockexpertai.com/reports/implied-growth-q4-2026
 
+The same files are mirrored on [Kaggle](https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record) and [Hugging Face](https://huggingface.co/datasets/Stockexpertai/us-implied-growth-vs-record); all our open datasets are grouped in this [Hugging Face collection](https://huggingface.co/collections/Stockexpertai/us-stock-valuation-open-data-stock-expert-ai).
+
 ## Citing
 
 See [CITATION.cff](CITATION.cff). Suggested form: *Stock Expert AI (2026). MoonshotScore Methodology. https://www.stockexpertai.com/methodology*
