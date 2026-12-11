@@ -1,0 +1,171 @@
+{
+  "profile": "tabular-data-package",
+  "name": "moonshotscore-v2-us-stocks-2026-12",
+  "title": "MoonshotScore V2 snapshot of US-listed stocks (2026-12-11)",
+  "description": "Stock Expert AI MoonshotScore V2 (engine v4.2): 0-100 educational research rating and five sector-relative pillar scores for US-listed common stocks and ADRs. Derived ratings only; no prices or financial statement figures. Educational rating, not a buy or sell recommendation.",
+  "version": "1.0.0",
+  "created": "2026-12-11T01:16:34.820Z",
+  "homepage": "https://www.stockexpertai.com/methodology",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Stock Expert AI",
+      "path": "https://www.stockexpertai.com",
+      "role": "publisher"
+    },
+    {
+      "title": "Sedat Anak",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "finance",
+    "stocks",
+    "equity-research",
+    "scoring",
+    "moonshotscore",
+    "us-equities"
+  ],
+  "sources": [
+    {
+      "title": "Stock Expert AI public research MCP endpoint and public stock list",
+      "path": "https://www.stockexpertai.com/mcp/research"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scores",
+      "path": "moonshotscore-v2-us-stocks-2026-12-11.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 716853,
+      "schema": {
+        "primaryKey": "ticker",
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "US exchange ticker",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company name"
+          },
+          {
+            "name": "exchange",
+            "type": "string",
+            "description": "Listing exchange as shown on the stock page (may be empty)"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Sector as shown on the stock page (may be empty)"
+          },
+          {
+            "name": "industry",
+            "type": "string",
+            "description": "Industry as shown on the stock page (may be empty)"
+          },
+          {
+            "name": "moonshot_score",
+            "type": "integer",
+            "description": "MoonshotScore V2, 0-100 against frozen sector norms",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "band",
+            "type": "string",
+            "description": "Exceptional (80-100), Strong (65-79), Fair (45-64), Weak (below 45)",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Exceptional",
+                "Strong",
+                "Fair",
+                "Weak"
+              ]
+            }
+          },
+          {
+            "name": "quality",
+            "type": "integer",
+            "description": "Business Quality pillar, 0-100 (50 = sector typical); weight 22; empty when the pillar had no usable data",
+            "constraints": {
+              "required": false,
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "safety",
+            "type": "integer",
+            "description": "Financial Safety pillar, 0-100; weight 18",
+            "constraints": {
+              "required": false,
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "valuation",
+            "type": "integer",
+            "description": "Valuation pillar, 0-100; weight 18",
+            "constraints": {
+              "required": false,
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "growth",
+            "type": "integer",
+            "description": "Growth Durability pillar, 0-100; weight 20",
+            "constraints": {
+              "required": false,
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "momentum",
+            "type": "integer",
+            "description": "Momentum pillar, 0-100; weight 22",
+            "constraints": {
+              "required": false,
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "score_as_of",
+            "type": "date",
+            "description": "Date of the score shown on the stock page"
+          },
+          {
+            "name": "page_url",
+            "type": "string",
+            "description": "Canonical stock page",
+            "format": "uri"
+          }
+        ]
+      }
+    }
+  ]
+}
