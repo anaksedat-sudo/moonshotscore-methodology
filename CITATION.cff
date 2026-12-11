@@ -8,11 +8,11 @@ authors:
   - family-names: "Anak"
     given-names: "Sedat"
     affiliation: "Stock Expert AI"
-version: "2.0"
-date-released: "2026-10-24"
+version: "4.2"
+date-released: "2026-12-11"
 license: CC-BY-4.0
 url: "https://www.stockexpertai.com/methodology"
-abstract: "Public specification of MoonshotScore V2, a 0-100 sector-relative rating of US-listed stocks built from five pillars (Business Quality, Financial Safety, Valuation, Growth Durability, Momentum), with bands, data sources, limitations and a one-month score-band check."
+abstract: "Public specification of MoonshotScore v4.2, a 0-100 rating of US-listed stocks built from five pillars (Business Quality 22, Financial Safety 18, Valuation 18, Growth Durability 20, Momentum 22) read against frozen sector norms and clamped to 1-99, with bands, data sources and limitations. The earlier engine v3.4 text is archived in docs/history/METHODOLOGY-v3.4.md."
 keywords:
   - stocks
   - equity research
@@ -22,7 +22,7 @@ keywords:
 identifiers:
   - type: doi
     value: "10.5281/zenodo.23274464"
-    description: "MoonshotScore snapshot of 3,638 US-listed stocks (26 Sep 2026) and a one-month score-band test"
+    description: "MoonshotScore snapshot of 3,638 US-listed stocks (26 Sep 2026) and a one-month score-band test (9-signal model, retired V1)"
   - type: doi
     value: "10.5281/zenodo.22728643"
     description: "Aggregate frequencies and coverage counts for a historical MoonshotScore snapshot (29 August 2026)"

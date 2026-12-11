@@ -1,12 +1,12 @@
 # One-month score-band check (31 Aug – 30 Sep 2026)
 
-A single, dated, descriptive check of how MoonshotScore V2 bands behaved over one month. It is published with its data on Zenodo: https://doi.org/10.5281/zenodo.23274464 (file `score-band-stress-test-2026-08-31_2026-09-30.csv`, CC BY 4.0).
+A single, dated, descriptive check of how MoonshotScore bands behaved over one month. The scores are from an older model: the Zenodo record describes them as "a composite of 9 signals", which the live methodology identifies as the retired V1 model. They are not comparable with current v4.2 scores. It is published with its data on Zenodo: https://doi.org/10.5281/zenodo.23274464 (file `score-band-stress-test-2026-08-31_2026-09-30.csv`, CC BY 4.0).
 
 > This is educational content, not investment advice. Past performance does not guarantee future results.
 
 ## Setup
 
-- **Scores:** point-in-time V2 scores captured on 29 Aug 2026, not recalculated afterwards.
+- **Scores:** point-in-time scores captured on 29 Aug 2026 (the 9-signal model described in the Zenodo record), not recalculated afterwards.
 - **Universe:** 633 analysed US common stocks and ADRs.
 - **Window:** entry at the 31 Aug 2026 close, exit at the 30 Sep 2026 close (price returns only).
 - **Benchmark:** SPY, which returned −0.58% over the same window.
