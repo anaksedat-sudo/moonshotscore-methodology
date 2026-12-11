@@ -16,8 +16,29 @@ small,footer{color:#555}
 [
 {
  "@context": "https://schema.org",
+ "@type": "DataCatalog",
+ "@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#catalog",
+ "name": "Stock Expert AI open datasets",
+ "description": "Open CC BY 4.0 datasets of derived US stock metrics published by Stock Expert AI: MoonshotScore ratings and reverse-DCF implied growth vs record. Derived figures only; the live, updating data is on www.stockexpertai.com.",
+ "url": "https://anaksedat-sudo.github.io/moonshotscore-methodology/",
+ "inLanguage": "en",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isAccessibleForFree": true,
+ "keywords": ["US stocks", "open data", "MoonshotScore", "valuation", "equity research"],
+ "publisher": {"@type": "Organization", "name": "Stock Expert AI", "url": "https://www.stockexpertai.com"},
+ "creator": {"@type": "Organization", "name": "Stock Expert AI", "url": "https://www.stockexpertai.com"},
+ "sameAs": ["https://github.com/anaksedat-sudo/moonshotscore-methodology", "https://huggingface.co/collections/Stockexpertai/us-stock-valuation-open-data-stock-expert-ai"],
+ "dataset": [
+  {"@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#moonshotscore-v2"},
+  {"@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#implied-growth"},
+  {"@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#v1-archive"}
+ ]
+},
+{
+ "@context": "https://schema.org",
  "@type": "Dataset",
  "@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#moonshotscore-v2",
+ "includedInDataCatalog": {"@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#catalog"},
  "name": "MoonshotScore V2 snapshot of US-listed stocks (2026-12-11)",
  "description": "MoonshotScore V2 (engine v4.2) 0-100 educational research rating and five sector-relative pillar scores (Business Quality, Financial Safety, Valuation, Growth Durability, Momentum) for 4,954 US-listed common stocks and ADRs, captured on 11 December 2026. Derived ratings only; no prices or financial statement figures. Educational rating, not a buy or sell recommendation.",
  "url": "https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/moonshotscore-v2",
@@ -48,6 +69,7 @@ small,footer{color:#555}
  "@context": "https://schema.org",
  "@type": "Dataset",
  "@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#implied-growth",
+ "includedInDataCatalog": {"@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#catalog"},
  "name": "What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)",
  "description": "Reverse-DCF implied ten-year free-cash-flow growth for 204 large US-listed companies next to their five-year compound free-cash-flow growth record, the gap in percentage points, and MoonshotScore. Derived metrics only; no raw vendor price or financial series. Data date 2026-12-09. Educational data, not investment advice.",
  "url": "https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth",
@@ -79,6 +101,7 @@ small,footer{color:#555}
  "@context": "https://schema.org",
  "@type": "Dataset",
  "@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#v1-archive",
+ "includedInDataCatalog": {"@id": "https://anaksedat-sudo.github.io/moonshotscore-methodology/#catalog"},
  "name": "MoonshotScore snapshot of 3,638 US-listed stocks (26 Sep 2026) and a one-month score-band test",
  "description": "Archived snapshot from the retired V1 MoonshotScore model (9-signal composite) for 3,638 US-listed stocks on 26 September 2026, with a one-month score-band check. Not comparable with V2 scores.",
  "identifier": "https://doi.org/10.5281/zenodo.23274464",
@@ -126,6 +149,9 @@ small,footer{color:#555}
 
 <h2 id="v1-archive">Archive: V1 snapshot (September 2026)</h2>
 <p>An earlier snapshot from the retired V1 model, kept for reference with a DOI: <a href="https://doi.org/10.5281/zenodo.23274464">10.5281/zenodo.23274464</a>. V1 and V2 scores measure different things, so don't join the two to study changes over time. Aggregate counts from an August 2026 snapshot: <a href="https://doi.org/10.5281/zenodo.22728643">10.5281/zenodo.22728643</a>.</p>
+
+<h2 id="mcp">Live data for AI assistants (MCP)</h2>
+<p>The same ratings, kept current, are served by a public read-only <a href="https://modelcontextprotocol.io">Model Context Protocol</a> endpoint, no key needed: <code>https://www.stockexpertai.com/mcp/research</code>. Tools: stock summary, compare 2–4 stocks, ranked screens, earnings dates, ticker search. <a href="https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/mcp">Description and tool list</a>.</p>
 
 <h2>Citing</h2>
 <p>Stock Expert AI (2026). Credit "Stock Expert AI, www.stockexpertai.com" and link the dataset. Machine-readable citation: <a href="https://github.com/anaksedat-sudo/moonshotscore-methodology/blob/main/CITATION.cff">CITATION.cff</a>.</p>

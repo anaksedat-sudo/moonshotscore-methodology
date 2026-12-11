@@ -1,0 +1,61 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "type": "SoftwareSourceCode",
+  "name": "MoonshotScore Methodology",
+  "version": "4.2",
+  "dateModified": "2026-12-11",
+  "datePublished": "2026-10-10",
+  "description": "Public specification of MoonshotScore v4.2, a 0-100 educational rating of US-listed stocks built from five sector-relative pillars (Business Quality 22, Financial Safety 18, Valuation 18, Growth Durability 20, Momentum 22), with two open CC BY 4.0 datasets of derived metrics only: MoonshotScore snapshot for 4,954 US-listed stocks (2026-12-11) and reverse-DCF implied free-cash-flow growth vs five-year record for 204 large US companies (2026-12-09). No raw vendor market data. Educational content, not investment advice.",
+  "codeRepository": "https://github.com/anaksedat-sudo/moonshotscore-methodology",
+  "url": "https://www.stockexpertai.com/methodology",
+  "readme": "https://github.com/anaksedat-sudo/moonshotscore-methodology#readme",
+  "issueTracker": "https://github.com/anaksedat-sudo/moonshotscore-methodology/issues",
+  "license": "https://spdx.org/licenses/CC-BY-4.0",
+  "programmingLanguage": [
+    "Python"
+  ],
+  "keywords": [
+    "stocks",
+    "equity research",
+    "factor scoring",
+    "fundamentals",
+    "valuation",
+    "reverse DCF",
+    "US equities",
+    "open data",
+    "MoonshotScore",
+    "Model Context Protocol"
+  ],
+  "author": [
+    {
+      "type": "Person",
+      "id": "https://orcid.org/0009-0003-0099-7840",
+      "givenName": "Sedat",
+      "familyName": "Anak",
+      "affiliation": {
+        "type": "Organization",
+        "name": "Stock Expert AI",
+        "url": "https://www.stockexpertai.com"
+      }
+    }
+  ],
+  "copyrightHolder": {
+    "type": "Organization",
+    "name": "Stock Expert AI",
+    "url": "https://www.stockexpertai.com"
+  },
+  "publisher": {
+    "type": "Organization",
+    "name": "Stock Expert AI",
+    "url": "https://www.stockexpertai.com"
+  },
+  "isPartOf": "https://www.stockexpertai.com",
+  "relatedLink": [
+    "https://www.stockexpertai.com",
+    "https://anaksedat-sudo.github.io/moonshotscore-methodology/",
+    "https://www.stockexpertai.com/mcp/research",
+    "https://doi.org/10.5281/zenodo.23274464"
+  ],
+  "identifier": "https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/anaksedat-sudo/moonshotscore-methodology",
+  "developmentStatus": "active"
+}

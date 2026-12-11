@@ -1,0 +1,50 @@
+{
+  "title": "MoonshotScore Methodology and open US stock datasets (engine v4.2)",
+  "upload_type": "dataset",
+  "description": "Public specification of MoonshotScore v4.2, a 0-100 educational rating of US-listed stocks built from five sector-relative pillars (Business Quality 22, Financial Safety 18, Valuation 18, Growth Durability 20, Momentum 22), with two open CC BY 4.0 datasets of derived metrics only: MoonshotScore snapshot for 4,954 US-listed stocks (2026-12-11) and reverse-DCF implied free-cash-flow growth vs five-year record for 204 large US companies (2026-12-09). No raw vendor market data. Educational content, not investment advice.",
+  "creators": [
+    {
+      "name": "Anak, Sedat",
+      "affiliation": "Stock Expert AI",
+      "orcid": "0009-0003-0099-7840"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "4.2",
+  "language": "eng",
+  "keywords": [
+    "stocks",
+    "equity research",
+    "factor scoring",
+    "fundamentals",
+    "valuation",
+    "reverse DCF",
+    "US equities",
+    "open data",
+    "MoonshotScore"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.stockexpertai.com/methodology",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://anaksedat-sudo.github.io/moonshotscore-methodology/",
+      "relation": "isDescribedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.23274464",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.22728643",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "The two referenced Zenodo DOIs are earlier records: 10.5281/zenodo.23274464 is the retired V1 (9-signal) snapshot of 26 Sep 2026; 10.5281/zenodo.22728643 holds aggregate counts from 29 Aug 2026. Neither is comparable with v4.2 scores."
+}

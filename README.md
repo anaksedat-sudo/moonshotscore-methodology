@@ -94,9 +94,13 @@ Versioned open datasets kept in this repository (CC BY 4.0, derived metrics only
 
 The same files are mirrored on [Kaggle](https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record) and [Hugging Face](https://huggingface.co/datasets/Stockexpertai/us-implied-growth-vs-record); all our open datasets are grouped in this [Hugging Face collection](https://huggingface.co/collections/Stockexpertai/us-stock-valuation-open-data-stock-expert-ai).
 
+## Use it from an AI assistant (MCP)
+
+The scores are also served live by a public, read-only [Model Context Protocol](https://modelcontextprotocol.io) endpoint, no key needed: `https://www.stockexpertai.com/mcp/research` (Streamable HTTP). Five tools: stock summary, compare 2–4 stocks, ranked screens, earnings dates, ticker search. Description in [`mcp/`](mcp/) ([`server.json`](mcp/server.json), [tool list snapshot](mcp/tools-snapshot.json)).
+
 ## Citing
 
-See [CITATION.cff](CITATION.cff). Suggested form: *Stock Expert AI (2026). MoonshotScore Methodology. https://www.stockexpertai.com/methodology*
+See [CITATION.cff](CITATION.cff). Machine-readable metadata is also in [`codemeta.json`](codemeta.json) and [`.zenodo.json`](.zenodo.json). Suggested form: *Stock Expert AI (2026). MoonshotScore Methodology. https://www.stockexpertai.com/methodology*
 
 ## Corrections
 
