@@ -22,6 +22,9 @@ keywords:
   - methodology
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25102064"
+    description: "US share prices: implied growth vs record (9 Dec 2026), Zenodo archive"
+  - type: doi
     value: "10.57967/hf/12366"
     description: "MoonshotScore snapshot of 4,954 US-listed stocks (11 Dec 2026), Hugging Face"
   - type: doi

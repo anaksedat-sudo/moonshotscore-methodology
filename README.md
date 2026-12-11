@@ -92,7 +92,7 @@ Versioned open datasets kept in this repository (CC BY 4.0, derived metrics only
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anaksedat-sudo/moonshotscore-methodology/blob/main/notebooks/explore-us-stock-scores.ipynb) Example notebook: [`notebooks/explore-us-stock-scores.ipynb`](notebooks/explore-us-stock-scores.ipynb) loads both CSVs with pandas and walks through score distribution, sectors, bands, the implied-growth gap and a join of the two files. Runs in Google Colab with one click, no setup.
 
-The same files are mirrored on [Kaggle](https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record) and [Hugging Face](https://huggingface.co/datasets/Stockexpertai/us-implied-growth-vs-record); all our open datasets are grouped in this [Hugging Face collection](https://huggingface.co/collections/Stockexpertai/us-stock-valuation-open-data-stock-expert-ai).
+Archived with a DOI on [Zenodo](https://doi.org/10.5281/zenodo.25102064). The same files are mirrored on [Kaggle](https://www.kaggle.com/datasets/stockexpertai/us-share-prices-implied-growth-vs-record) and [Hugging Face](https://huggingface.co/datasets/Stockexpertai/us-implied-growth-vs-record); all our open datasets are grouped in this [Hugging Face collection](https://huggingface.co/collections/Stockexpertai/us-stock-valuation-open-data-stock-expert-ai).
 
 ## Use it from an AI assistant (MCP)
 
