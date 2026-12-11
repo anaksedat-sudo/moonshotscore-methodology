@@ -1,0 +1,4 @@
+body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:980px;margin:0 auto;padding:24px;color:#1b1f24;background:#fff}
+h1,h2{line-height:1.25}a{color:#0f7a66}img{max-width:100%;height:auto;border:1px solid #e3e6ea;border-radius:6px}
+pre,code,textarea{font:13px/1.4 ui-monospace,Menlo,monospace;background:#f5f7f9;border-radius:4px}pre{padding:10px;overflow:auto;white-space:pre-wrap}
+figure{margin:28px 0}button{display:none}
