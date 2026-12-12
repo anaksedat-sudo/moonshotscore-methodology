@@ -118,3 +118,4 @@ Permanently archived by [Software Heritage](https://archive.softwareheritage.org
 
 - Q4 2026 chart pack (5 figures, CC BY 4.0): https://doi.org/10.6084/m9.figshare.35305336
 - Kaggle mirrors with DOI: implied growth https://doi.org/10.34740/kaggle/dsv/23924440 · MoonshotScore snapshot https://doi.org/10.34740/kaggle/dsv/23933196
+- Archive copies: Internet Archive (report PDF + data + charts) https://archive.org/details/stockexpertai-q4-2026-implied-growth-report · Harvard Dataverse (under review) https://doi.org/10.7910/DVN/IW68OE
