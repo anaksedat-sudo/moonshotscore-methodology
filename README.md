@@ -115,3 +115,5 @@ Documentation in this repository is licensed under [CC BY 4.0](LICENSE). "Moonsh
 This is educational content, not investment advice. Past performance does not guarantee future results.
 
 Permanently archived by [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/anaksedat-sudo/moonshotscore-methodology) (snapshot `swh:1:snp:2d0dfe6754e8c5071123585bfffd58c0c37ca486`, 11 Dec 2026).
+
+- Q4 2026 chart pack (5 figures, CC BY 4.0): https://doi.org/10.6084/m9.figshare.35305336
