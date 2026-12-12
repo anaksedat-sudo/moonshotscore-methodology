@@ -15,7 +15,7 @@ This repository documents how the score is built, how it is banded, what data it
 
 MoonshotScore rates an eligible US-listed company from 0 to 100 against **frozen sector norms**, using five pillars: business quality, financial safety, valuation, growth durability and momentum. On each pillar, 50 is the sector's typical company. It is an analytical summary of reported data, not a forecast and not a probability of future returns.
 
-Current model: **MoonshotScore V2 (engine v4.2)**. Only the V1 model is retired. The retired V1 nine-signal model is documented in [METHODOLOGY.md](METHODOLOGY.md#historical-v1-model-retired) for archived records only. The earlier engine v3.4 specification (peer-ranked, weights 26/20/18/16/12) is archived in [docs/history/METHODOLOGY-v3.4.md](docs/history/METHODOLOGY-v3.4.md).
+Current model: **MoonshotScore v4.2**; earlier versions 1 and 2 are retired. The retired V1 nine-signal model is documented in [METHODOLOGY.md](METHODOLOGY.md#historical-v1-model-retired) for archived records only. The earlier engine v3.4 specification (peer-ranked, weights 26/20/18/16/12) is archived in [docs/history/METHODOLOGY-v3.4.md](docs/history/METHODOLOGY-v3.4.md).
 
 ## The five pillars
 

@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "moonshotscore-v2-us-stocks-2026-12",
   "title": "MoonshotScore V2 snapshot of US-listed stocks (2026-12-11)",
-  "description": "Stock Expert AI MoonshotScore V2 (engine v4.2): 0-100 educational research rating and five sector-relative pillar scores for US-listed common stocks and ADRs. Derived ratings only; no prices or financial statement figures. Educational rating, not a buy or sell recommendation.",
+  "description": "Stock Expert AI MoonshotScore v4.2: 0-100 educational research rating and five sector-relative pillar scores for US-listed common stocks and ADRs. Derived ratings only; no prices or financial statement figures. Educational rating, not a buy or sell recommendation.",
   "version": "1.0.0",
   "created": "2026-12-11T01:16:34.820Z",
   "homepage": "https://www.stockexpertai.com/methodology",
