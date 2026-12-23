@@ -3,7 +3,7 @@
   "type": "SoftwareSourceCode",
   "name": "MoonshotScore Methodology",
   "version": "4.2",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-23",
   "datePublished": "2026-10-10",
   "description": "Public specification of MoonshotScore v4.2, a 0-100 educational rating of US-listed stocks built from five sector-relative pillars (Business Quality 22, Financial Safety 18, Valuation 18, Growth Durability 20, Momentum 22), with two open CC BY 4.0 datasets of derived metrics only: MoonshotScore snapshot for 4,954 US-listed stocks (2026-12-11) and reverse-DCF implied free-cash-flow growth vs five-year record for 204 large US companies (2026-12-09). No raw vendor market data. Educational content, not investment advice.",
   "codeRepository": "https://github.com/anaksedat-sudo/moonshotscore-methodology",
@@ -54,7 +54,28 @@
     "https://www.stockexpertai.com",
     "https://anaksedat-sudo.github.io/moonshotscore-methodology/",
     "https://www.stockexpertai.com/mcp/research",
-    "https://doi.org/10.5281/zenodo.23274464"
+    "https://doi.org/10.5281/zenodo.23274464",
+    "https://doi.org/10.2139/ssrn.7813339"
+  ],
+  "referencePublication": [
+    {
+      "type": "ScholarlyArticle",
+      "id": "https://doi.org/10.2139/ssrn.7813339",
+      "name": "MoonshotScore V2: Method and an Open Snapshot of Sector-relative Ratings for 4,954 US-listed Stocks (December 2026)",
+      "datePublished": "2026-12-23",
+      "author": [
+        {
+          "type": "Person",
+          "id": "https://orcid.org/0009-0003-0099-7840",
+          "givenName": "Sedat",
+          "familyName": "Anak"
+        }
+      ],
+      "publisher": {
+        "type": "Organization",
+        "name": "SSRN"
+      }
+    }
   ],
   "identifier": "https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/anaksedat-sudo/moonshotscore-methodology",
   "developmentStatus": "active"

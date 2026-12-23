@@ -12,6 +12,8 @@ Source of truth: the live pages https://www.stockexpertai.com/methodology (markd
 
 The current model is MoonshotScore v4.2; earlier versions 1 and 2 are retired and do not describe the current score.
 
+A citable description of this model and its December 2026 snapshot is on SSRN: Anak, S. (2026), https://doi.org/10.2139/ssrn.7813339. The paper calls the model "V2"; it is the same five-pillar model, engine v4.2.
+
 > This is educational content, not investment advice. Past performance does not guarantee future results.
 
 ## 1. Scored universe

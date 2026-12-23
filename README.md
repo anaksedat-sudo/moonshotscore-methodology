@@ -7,7 +7,8 @@ This repository documents how the score is built, how it is banded, what data it
 - Live methodology: https://www.stockexpertai.com/methodology
 - Technical appendix (generated from the engine constants): https://www.stockexpertai.com/moonshot-methodology#technical-appendix
 - Pricing and free-tier limits: https://www.stockexpertai.com/pricing
-- Open dataset (CC BY 4.0): https://doi.org/10.5281/zenodo.23274464
+- Working paper (SSRN, December 2026): https://doi.org/10.2139/ssrn.7813339
+- Open dataset, current model (CC BY 4.0): https://doi.org/10.57967/hf/12366
 
 > This is educational content, not investment advice. Past performance does not guarantee future results.
 
@@ -15,7 +16,7 @@ This repository documents how the score is built, how it is banded, what data it
 
 MoonshotScore rates an eligible US-listed company from 0 to 100 against **frozen sector norms**, using five pillars: business quality, financial safety, valuation, growth durability and momentum. On each pillar, 50 is the sector's typical company. It is an analytical summary of reported data, not a forecast and not a probability of future returns.
 
-Current model: **MoonshotScore v4.2**; earlier versions 1 and 2 are retired. The retired V1 nine-signal model is documented in [METHODOLOGY.md](METHODOLOGY.md#historical-v1-model-retired) for archived records only. The earlier engine v3.4 specification (peer-ranked, weights 26/20/18/16/12) is archived in [docs/history/METHODOLOGY-v3.4.md](docs/history/METHODOLOGY-v3.4.md).
+Current model: **MoonshotScore v4.2**; earlier versions 1 and 2 are retired. The working paper and the dataset folder use the name "V2" for this same five-pillar model (engine v4.2). The retired V1 nine-signal model is documented in [METHODOLOGY.md](METHODOLOGY.md#historical-v1-model-retired) for archived records only. The earlier engine v3.4 specification (peer-ranked, weights 26/20/18/16/12) is archived in [docs/history/METHODOLOGY-v3.4.md](docs/history/METHODOLOGY-v3.4.md).
 
 ## The five pillars
 
@@ -100,7 +101,11 @@ The scores are also served live by a public, read-only [Model Context Protocol](
 
 ## Citing
 
-See [CITATION.cff](CITATION.cff). Machine-readable metadata is also in [`codemeta.json`](codemeta.json) and [`.zenodo.json`](.zenodo.json). Suggested form: *Stock Expert AI (2026). MoonshotScore Methodology. https://www.stockexpertai.com/methodology*
+See [CITATION.cff](CITATION.cff). Machine-readable metadata is also in [`codemeta.json`](codemeta.json) and [`.zenodo.json`](.zenodo.json).
+
+- The method, and the December 2026 snapshot as the paper describes it: Anak, S. (2026). *MoonshotScore V2: Method and an Open Snapshot of Sector-relative Ratings for 4,954 US-listed Stocks (December 2026)*. SSRN. https://doi.org/10.2139/ssrn.7813339
+- The scores themselves: Anak, S. (2026). *MoonshotScore snapshot of 4,954 US-listed stocks* (11 Dec 2026) [Data set]. Stock Expert AI. https://doi.org/10.57967/hf/12366
+- The current rules, which can change after the paper: Stock Expert AI (2026). *MoonshotScore Methodology*. https://www.stockexpertai.com/methodology
 
 ## Corrections
 

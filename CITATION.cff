@@ -22,6 +22,9 @@ keywords:
   - methodology
 identifiers:
   - type: doi
+    value: "10.2139/ssrn.7813339"
+    description: "Working paper: method and December 2026 snapshot of MoonshotScore V2 (engine v4.2), SSRN"
+  - type: doi
     value: "10.5281/zenodo.25102064"
     description: "US share prices: implied growth vs record (9 Dec 2026), Zenodo archive"
   - type: doi
@@ -49,16 +52,19 @@ identifiers:
     value: "10.5281/zenodo.22728643"
     description: "Aggregate frequencies and coverage counts for a historical MoonshotScore snapshot (29 August 2026)"
 preferred-citation:
-  type: data
-  title: "MoonshotScore snapshot of 3,638 US-listed stocks (26 Sep 2026) and a one-month score-band test"
+  type: article
+  title: "MoonshotScore V2: Method and an Open Snapshot of Sector-relative Ratings for 4,954 US-listed Stocks (December 2026)"
   authors:
     - family-names: "Anak"
       given-names: "Sedat"
-  publisher:
-    name: "Zenodo"
-  version: "1.0"
-  doi: "10.5281/zenodo.23274464"
-  date-released: "2026-10-10"
+      orcid: "https://orcid.org/0009-0003-0099-7840"
+      affiliation: "Stock Expert AI"
+  journal: "SSRN Electronic Journal"
+  year: 2026
+  month: 12
+  doi: "10.2139/ssrn.7813339"
+  url: "https://ssrn.com/abstract=7813339"
+  notes: "Working paper. The paper's V2 is the current five-pillar model, engine v4.2."
 references:
   - type: data
     title: "What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)"

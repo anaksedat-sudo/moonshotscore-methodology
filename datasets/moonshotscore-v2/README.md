@@ -76,6 +76,10 @@ Every row's `band` matches its `moonshot_score` under the published cut-offs. Th
 
 ## Citation
 
+The method and this snapshot are described in a working paper: Anak, S. (2026). *MoonshotScore V2: Method and an Open Snapshot of Sector-relative Ratings for 4,954 US-listed Stocks (December 2026)*. SSRN. https://doi.org/10.2139/ssrn.7813339
+
+To cite the data file itself:
+
 Anak, S. (2026). *MoonshotScore V2 snapshot of US-listed stocks, 11 December 2026* (Version 1.0) [Data set]. Stock Expert AI. https://www.stockexpertai.com/methodology
 
 ```bibtex

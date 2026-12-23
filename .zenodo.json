@@ -26,6 +26,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "10.2139/ssrn.7813339",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-workingpaper"
+    },
+    {
       "identifier": "https://www.stockexpertai.com/methodology",
       "relation": "isDocumentedBy",
       "resource_type": "publication-other"
