@@ -37,7 +37,7 @@ identifiers:
     value: "10.6084/m9.figshare.35305336"
     description: "Q4 2026 implied-growth chart pack (5 figures), Figshare"
   - type: doi
-    value: "10.34740/kaggle/dsv/23924440"
+    value: "10.34740/kaggle/dsv/25118492"
     description: "US share prices: implied growth vs record, Kaggle mirror"
   - type: doi
     value: "10.34740/kaggle/dsv/23933196"
