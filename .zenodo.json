@@ -1,7 +1,7 @@
 {
   "title": "MoonshotScore Methodology and open US stock datasets (engine v4.2)",
   "upload_type": "dataset",
-  "description": "Public specification of MoonshotScore v4.2, a 0-100 educational rating of US-listed stocks built from five sector-relative pillars (Business Quality 22, Financial Safety 18, Valuation 18, Growth Durability 20, Momentum 22), with two open CC BY 4.0 datasets of derived metrics only: MoonshotScore snapshot for 4,954 US-listed stocks (2026-12-11) and reverse-DCF implied free-cash-flow growth vs five-year record for 204 large US companies (2026-12-09). No raw vendor market data. Educational content, not investment advice.",
+  "description": "Public specification of MoonshotScore v4.2, a 0-100 educational rating of US-listed stocks built from five sector-relative pillars (Business Quality 22, Financial Safety 18, Valuation 18, Growth Durability 20, Momentum 22), with two open CC BY 4.0 datasets of derived metrics only: MoonshotScore snapshot for 4,954 US-listed stocks (2026-12-11) and reverse-DCF implied free-cash-flow growth vs five-year record for 200 large US companies (2026-12-09). No raw vendor market data. Educational content, not investment advice.",
   "creators": [
     {
       "name": "Anak, Sedat",

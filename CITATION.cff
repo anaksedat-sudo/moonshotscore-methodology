@@ -25,8 +25,8 @@ identifiers:
     value: "10.2139/ssrn.7813339"
     description: "Working paper: method and December 2026 snapshot of MoonshotScore V2 (engine v4.2), SSRN"
   - type: doi
-    value: "10.5281/zenodo.25102064"
-    description: "US share prices: implied growth vs record (9 Dec 2026), Zenodo archive"
+    value: "10.5281/zenodo.25102063"
+    description: "US share prices: implied growth vs record (data of 9 Dec 2026), Zenodo archive, always the newest version"
   - type: doi
     value: "10.57967/hf/12366"
     description: "MoonshotScore snapshot of 4,954 US-listed stocks (11 Dec 2026), Hugging Face"
@@ -67,12 +67,12 @@ preferred-citation:
   notes: "Working paper. The paper's V2 is the current five-pillar model, engine v4.2."
 references:
   - type: data
-    title: "What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)"
+    title: "What US share prices assume: implied free-cash-flow growth vs five-year record (200 large US companies)"
     authors:
       - name: "Stock Expert AI"
-    version: "2026-12-09"
-    date-released: "2026-12-10"
+    version: "2026-12-09.1"
+    date-released: "2026-12-26"
     license: CC-BY-4.0
     url: "https://www.stockexpertai.com/valuation/implied-growth"
     repository: "https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth"
-    abstract: "Reverse-DCF implied ten-year free-cash-flow growth for 204 large US companies next to their five-year compound free-cash-flow growth record, with the gap in percentage points and MoonshotScore. Derived metrics only; data date 2026-12-09."
+    abstract: "Reverse-DCF implied ten-year free-cash-flow growth for 200 large US companies next to their five-year compound free-cash-flow growth record, with the gap in percentage points and MoonshotScore. Derived metrics only; data date 2026-12-09, corrected 2026-12-26."

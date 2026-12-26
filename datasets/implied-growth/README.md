@@ -1,9 +1,10 @@
 # What US share prices assume: implied free-cash-flow growth vs five-year record
 
-An open table of **204 large US-listed companies**. For each one it shows the yearly free-cash-flow growth over the next ten years that today's market value implies (a reverse discounted-cash-flow), next to the growth the company actually delivered over its last five fiscal years, and the gap between the two.
+An open table of **200 large US-listed companies**. For each one it shows the yearly free-cash-flow growth over the next ten years that today's market value implies (a reverse discounted-cash-flow), next to the growth the company actually delivered over its last five fiscal years, and the gap between the two.
 
 - **Data date:** 2026-12-09
-- **Rows:** 204 companies, 11 sectors
+- **Version:** second, corrected 26 December 2026
+- **Rows:** 200 companies, 11 sectors
 - **File:** [`implied-growth-2026-12-09.csv`](implied-growth-2026-12-09.csv) (UTF-8, comma-separated, header row)
 - **Schema:** [`datapackage.json`](datapackage.json) ([Frictionless Data](https://specs.frictionlessdata.io/data-package/) Tabular Data Package)
 - **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
@@ -58,14 +59,14 @@ Full method: https://www.stockexpertai.com/valuation-methodology
 
 ## How to cite
 
-> Stock Expert AI (2026). *What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)*, data as of 2026-12-09. CC BY 4.0. https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth
+> Stock Expert AI (2026). *What US share prices assume: implied free-cash-flow growth vs five-year record (200 large US companies)*, data as of 2026-12-09. CC BY 4.0. https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth
 
 BibTeX:
 
 ```bibtex
 @misc{stockexpertai_implied_growth_20261209,
   author       = {{Stock Expert AI}},
-  title        = {What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)},
+  title        = {What US share prices assume: implied free-cash-flow growth vs five-year record (200 large US companies)},
   year         = {2026},
   note         = {Data as of 2026-12-09. CC BY 4.0},
   howpublished = {\url{https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth}},
@@ -79,7 +80,17 @@ BibTeX:
 
 Credit line: **"Data: Stock Expert AI, Implied growth vs record (https://www.stockexpertai.com/valuation/implied-growth), CC BY 4.0."**
 
-## Corrections
+## Correction, 26 December 2026
+
+Eight of the 204 rows in the first version were wrong: four are taken out, four carry other figures. 94 of 200 prices ask for more growth than the company delivered, first printed as 97 of 204.
+
+- Taken out: Enel Chile (ENIC), FEMSA (FMX) and Rentokil (RTO), which changed the currency they report in, so two currencies had been compared; Charles Schwab (SCHW), where a quarter missing from the data had been counted as zero.
+- Rio Tinto Group (RIO): the price asks for 12.1% a year, not 0.3%.
+- Western Midstream Partners, LP (WES): the price asks for 3.9% a year, not 39.9%.
+- Realty Income Corporation (O): the price asks for 2.5% a year, not 11.0%; delivered 28.4%, not 29.3%.
+- Trimble Inc. (TRMB): the price asks for 3.9% a year, not 8.6%; delivered -10.1%, not -26.4%.
+- The other 196 rows are the same, byte for byte. The data date stays 2026-12-09.
+- The page of the report lists every changed row: https://www.stockexpertai.com/reports/implied-growth-q4-2026
 
 Report errors to sedat@stockexpertai.com.
 

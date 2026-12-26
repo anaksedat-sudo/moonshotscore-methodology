@@ -2,9 +2,9 @@
   "profile": "tabular-data-package",
   "name": "stockexpertai-implied-growth",
   "id": "https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth",
-  "title": "What US share prices assume: implied free-cash-flow growth vs five-year record (204 large US companies)",
-  "description": "Reverse-DCF implied ten-year free-cash-flow growth for 204 large US-listed companies next to their five-year compound free-cash-flow growth record, the gap in percentage points, and MoonshotScore. Derived metrics only; no raw vendor price or financial series. Educational data, not investment advice.",
-  "version": "2026-12-09",
+  "title": "What US share prices assume: implied free-cash-flow growth vs five-year record (200 large US companies)",
+  "description": "Reverse-DCF implied ten-year free-cash-flow growth for 200 large US-listed companies next to their five-year compound free-cash-flow growth record, the gap in percentage points, and MoonshotScore. Derived metrics only; no raw vendor price or financial series. Educational data, not investment advice.",
+  "version": "2026-12-09.1",
   "created": "2026-12-10T00:00:00Z",
   "homepage": "https://www.stockexpertai.com/valuation/implied-growth",
   "keywords": ["finance", "stocks", "valuation", "reverse dcf", "implied growth", "free cash flow", "us equities"],
@@ -41,8 +41,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 22882,
-      "hash": "sha256:9ca0e94aad2096d2091925484eebb4a7f8cb9e242f67650d9d358bca0a78a598",
+      "bytes": 22401,
+      "hash": "sha256:7bd88dfdd82fd4a1d05b4ee2c52b7cf40acb28ea22e831d3e5fd5a6d6048d059",
       "dialect": { "delimiter": ",", "quoteChar": "\"", "header": true },
       "schema": {
         "fields": [
